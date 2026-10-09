@@ -5,7 +5,7 @@
 
 A lightweight, zero-dependency C compiler written from scratch. It compiles C source code into AArch64 assembly, which can then be assembled using GAS or by using my custom [ARM Assembler](https://github.com/BJL156/ARM-Assembler).
 
-This C compiler is the next stage of my AArch64 toolchain, continuing from my previous project: [ARM Assembler](https://github.com/BJL156/ARM-Assembler). By using both of these projects together, they create a toolchain that starts from C source code and goes all the way down the pipeline to an runnable ELF64 executable.
+This C compiler is the next stage of my AArch64 toolchain, continuing from my previous project: [ARM Assembler](https://github.com/BJL156/ARM-Assembler). By using both of these projects together, they create a toolchain that starts from C source code and goes all the way down the pipeline turning into a runnable ELF64 executable.
 
 ## Supported C Features
 The compiler currently supports a subset of C, including:

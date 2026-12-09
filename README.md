@@ -32,7 +32,7 @@ The compiler currently supports a subset of C, including:
 Reads C source code and converts it to a sequence of tokens. It handles whitespace, keywords, identifiers, literals, and operators.
 
 ### Parser
-Builds an abstract syntax tree (AST) that represents the structure of the program. It handles declarations, statements, expressions, and control flow.
+Uses a recursive descent parser to analyze tokens and construct an Abstract Syntax Tree (AST) to represent declarations, statements, expressions, and control flow.
 
 ### Code Generation
 Traverses the AST to produce the AArch64 assembly. It handles function prologues and epilogues, variables, pointers, operators, the program entry point and exit code by recognizing the main function.
